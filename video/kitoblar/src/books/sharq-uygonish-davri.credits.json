@@ -1,0 +1,47 @@
+{
+  "somoniy": {
+    "license": "CC BY-SA 3.0",
+    "artist": "Hylgeriak / Wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:Samanid_mausoleum_bukhara.jpg"
+  },
+  "kalon-minora": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalan_Minaret_02.jpg"
+  },
+  "ibn-sino": {
+    "license": "CC BY 4.0",
+    "artist": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Avicenna_Wellcome_M0000768.jpg"
+  },
+  "qonun": {
+    "license": "Public domain",
+    "artist": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Avicenna_canon_1597.jpg"
+  },
+  "astrolabiya": {
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Arabic_astrolabe_2.jpg"
+  },
+  "buxoriy": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Farsizabon",
+    "page": "https://commons.wikimedia.org/wiki/File:Imam_Al-Bukhari_memorial_komlpex.jpg"
+  },
+  "yassaviy": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Adam Harangozó",
+    "page": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Khoja_Ahmed_Yasawi_in_Turkistan_6.jpg"
+  },
+  "xiva": {
+    "license": "CC BY-SA 2.0",
+    "artist": "Fulvio Spada from Torino, Italy",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_the_city_walls,_Khiva_(4934484894).jpg"
+  },
+  "rasadxona": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg_Observatory_01.jpg"
+  }
+}

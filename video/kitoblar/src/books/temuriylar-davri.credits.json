@@ -1,0 +1,57 @@
+{
+  "gur-amir": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Gur-e_Amir_01.jpg"
+  },
+  "shohizinda": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Shah-i-Zinda_02.jpg"
+  },
+  "registon-ulugbek": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Nassima Chahboun",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg_Madrasa.jpg"
+  },
+  "ulugbek-rasadxona": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg_Observatory_01.jpg"
+  },
+  "ulugbek-portret": {
+    "license": "Public domain",
+    "artist": "1425-1450 artist",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg_portrait.jpg"
+  },
+  "ulugbek-adolat": {
+    "license": "Public domain",
+    "artist": "1599 artist, Turkey",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg_dispensing_justice_in_Khurasan._Rawzat_al-Safa,_1599_(British_Library,_Or._5736).jpg"
+  },
+  "ulugbek-kuzatuv": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Davide Mauro",
+    "page": "https://commons.wikimedia.org/wiki/File:Mirzo_Ulughbek_and_Ali_Kushchi_in_the_observatory.jpg"
+  },
+  "husayn-toj": {
+    "license": "Public domain",
+    "artist": "Mansur (attribution)",
+    "page": "https://commons.wikimedia.org/wiki/File:Coronation_of_Sultan_Husayn_Mirza_Bayqara_(LTS1995.2.26).jpg"
+  },
+  "behzod-qala": {
+    "license": "Public domain",
+    "artist": "Kamāl ud-Dīn Behzād",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamal-ud-din_Bihzad_-_Construction_of_the_fort_of_Kharnaq.jpg"
+  },
+  "navoiy-haykal": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Artemev Nikolay",
+    "page": "https://commons.wikimedia.org/wiki/File:Alisher_Navoi_Monument_in_Tashkent.jpg"
+  },
+  "bobur-1510": {
+    "license": "Public domain",
+    "artist": "Circa 1590 artist",
+    "page": "https://commons.wikimedia.org/wiki/File:Babur_in_1510_(27_years_old)_(f._13b,_detail)._Miniature_from_the_manuscript_Baburnama_of_1590._British_Library_Or._3714.jpg"
+  }
+}

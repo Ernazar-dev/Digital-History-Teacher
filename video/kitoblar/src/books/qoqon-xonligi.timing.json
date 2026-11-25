@@ -1,0 +1,266 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 5.52
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 6.12
+    }
+  ],
+  "tashkil": [
+    {
+      "file": "tashkil-0.mp3",
+      "seconds": 9.67
+    },
+    {
+      "file": "tashkil-1.mp3",
+      "seconds": 6.6
+    },
+    {
+      "file": "tashkil-2.mp3",
+      "seconds": 11.23
+    },
+    {
+      "file": "tashkil-3.mp3",
+      "seconds": 6.12
+    }
+  ],
+  "afsona": [
+    {
+      "file": "afsona-0.mp3",
+      "seconds": 10.03
+    },
+    {
+      "file": "afsona-1.mp3",
+      "seconds": 4.08
+    },
+    {
+      "file": "afsona-2.mp3",
+      "seconds": 7.2
+    },
+    {
+      "file": "afsona-3.mp3",
+      "seconds": 6.19
+    }
+  ],
+  "xviii": [
+    {
+      "file": "xviii-0.mp3",
+      "seconds": 11.04
+    },
+    {
+      "file": "xviii-1.mp3",
+      "seconds": 12.19
+    },
+    {
+      "file": "xviii-2.mp3",
+      "seconds": 14.21
+    }
+  ],
+  "olimxon": [
+    {
+      "file": "olimxon-0.mp3",
+      "seconds": 11.59
+    },
+    {
+      "file": "olimxon-1.mp3",
+      "seconds": 5.57
+    },
+    {
+      "file": "olimxon-2.mp3",
+      "seconds": 4.8
+    },
+    {
+      "file": "olimxon-3.mp3",
+      "seconds": 6.89
+    }
+  ],
+  "umarxon": [
+    {
+      "file": "umarxon-0.mp3",
+      "seconds": 8.64
+    },
+    {
+      "file": "umarxon-1.mp3",
+      "seconds": 10.99
+    },
+    {
+      "file": "umarxon-2.mp3",
+      "seconds": 7.22
+    },
+    {
+      "file": "umarxon-3.mp3",
+      "seconds": 9.58
+    }
+  ],
+  "madalixon": [
+    {
+      "file": "madalixon-0.mp3",
+      "seconds": 10.1
+    },
+    {
+      "file": "madalixon-1.mp3",
+      "seconds": 13.87
+    },
+    {
+      "file": "madalixon-2.mp3",
+      "seconds": 5.76
+    },
+    {
+      "file": "madalixon-3.mp3",
+      "seconds": 4.54
+    }
+  ],
+  "inqiroz": [
+    {
+      "file": "inqiroz-0.mp3",
+      "seconds": 12.1
+    },
+    {
+      "file": "inqiroz-1.mp3",
+      "seconds": 7.08
+    },
+    {
+      "file": "inqiroz-2.mp3",
+      "seconds": 8.62
+    },
+    {
+      "file": "inqiroz-3.mp3",
+      "seconds": 9.34
+    }
+  ],
+  "tugatilish": [
+    {
+      "file": "tugatilish-0.mp3",
+      "seconds": 11.93
+    },
+    {
+      "file": "tugatilish-1.mp3",
+      "seconds": 7.18
+    },
+    {
+      "file": "tugatilish-2.mp3",
+      "seconds": 12.02
+    },
+    {
+      "file": "tugatilish-3.mp3",
+      "seconds": 11.54
+    }
+  ],
+  "tuzilish": [
+    {
+      "file": "tuzilish-0.mp3",
+      "seconds": 8.74
+    },
+    {
+      "file": "tuzilish-1.mp3",
+      "seconds": 7.66
+    },
+    {
+      "file": "tuzilish-2.mp3",
+      "seconds": 8.23
+    },
+    {
+      "file": "tuzilish-3.mp3",
+      "seconds": 10.15
+    }
+  ],
+  "xojalik": [
+    {
+      "file": "xojalik-0.mp3",
+      "seconds": 9.41
+    },
+    {
+      "file": "xojalik-1.mp3",
+      "seconds": 9.34
+    },
+    {
+      "file": "xojalik-2.mp3",
+      "seconds": 6.86
+    },
+    {
+      "file": "xojalik-3.mp3",
+      "seconds": 7.3
+    }
+  ],
+  "savdo": [
+    {
+      "file": "savdo-0.mp3",
+      "seconds": 9.38
+    },
+    {
+      "file": "savdo-1.mp3",
+      "seconds": 7.85
+    },
+    {
+      "file": "savdo-2.mp3",
+      "seconds": 7.25
+    },
+    {
+      "file": "savdo-3.mp3",
+      "seconds": 7.1
+    }
+  ],
+  "madaniyat": [
+    {
+      "file": "madaniyat-0.mp3",
+      "seconds": 12.86
+    },
+    {
+      "file": "madaniyat-1.mp3",
+      "seconds": 9.74
+    },
+    {
+      "file": "madaniyat-2.mp3",
+      "seconds": 12.29
+    },
+    {
+      "file": "madaniyat-3.mp3",
+      "seconds": 7.34
+    }
+  ],
+  "toshkent": [
+    {
+      "file": "toshkent-0.mp3",
+      "seconds": 11.09
+    },
+    {
+      "file": "toshkent-1.mp3",
+      "seconds": 11.78
+    },
+    {
+      "file": "toshkent-2.mp3",
+      "seconds": 11.76
+    },
+    {
+      "file": "toshkent-3.mp3",
+      "seconds": 6.46
+    }
+  ],
+  "ahamiyat": [
+    {
+      "file": "ahamiyat-0.mp3",
+      "seconds": 9
+    },
+    {
+      "file": "ahamiyat-1.mp3",
+      "seconds": 7.94
+    },
+    {
+      "file": "ahamiyat-2.mp3",
+      "seconds": 6.6
+    },
+    {
+      "file": "ahamiyat-3.mp3",
+      "seconds": 9.5
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}

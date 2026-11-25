@@ -1,0 +1,248 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 3.65
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 6.29
+    }
+  ],
+  "manbalar": [
+    {
+      "file": "manbalar-0.mp3",
+      "seconds": 9.41
+    },
+    {
+      "file": "manbalar-1.mp3",
+      "seconds": 9.17
+    },
+    {
+      "file": "manbalar-2.mp3",
+      "seconds": 9.89
+    }
+  ],
+  "tashkil": [
+    {
+      "file": "tashkil-0.mp3",
+      "seconds": 6.31
+    },
+    {
+      "file": "tashkil-1.mp3",
+      "seconds": 9.46
+    },
+    {
+      "file": "tashkil-2.mp3",
+      "seconds": 6.29
+    },
+    {
+      "file": "tashkil-3.mp3",
+      "seconds": 12.67
+    }
+  ],
+  "hojimxon": [
+    {
+      "file": "hojimxon-0.mp3",
+      "seconds": 14.81
+    },
+    {
+      "file": "hojimxon-1.mp3",
+      "seconds": 8.18
+    },
+    {
+      "file": "hojimxon-2.mp3",
+      "seconds": 11.52
+    },
+    {
+      "file": "hojimxon-3.mp3",
+      "seconds": 3.96
+    }
+  ],
+  "abulgozi": [
+    {
+      "file": "abulgozi-0.mp3",
+      "seconds": 10.97
+    },
+    {
+      "file": "abulgozi-1.mp3",
+      "seconds": 5.35
+    },
+    {
+      "file": "abulgozi-2.mp3",
+      "seconds": 12.67
+    },
+    {
+      "file": "abulgozi-3.mp3",
+      "seconds": 8.69
+    }
+  ],
+  "inqiroz": [
+    {
+      "file": "inqiroz-0.mp3",
+      "seconds": 9.26
+    },
+    {
+      "file": "inqiroz-1.mp3",
+      "seconds": 10.37
+    },
+    {
+      "file": "inqiroz-2.mp3",
+      "seconds": 8.78
+    },
+    {
+      "file": "inqiroz-3.mp3",
+      "seconds": 9.46
+    }
+  ],
+  "qongirot": [
+    {
+      "file": "qongirot-0.mp3",
+      "seconds": 9.6
+    },
+    {
+      "file": "qongirot-1.mp3",
+      "seconds": 8.28
+    },
+    {
+      "file": "qongirot-2.mp3",
+      "seconds": 3.79
+    },
+    {
+      "file": "qongirot-3.mp3",
+      "seconds": 11.86
+    }
+  ],
+  "rahimxon": [
+    {
+      "file": "rahimxon-0.mp3",
+      "seconds": 6.34
+    },
+    {
+      "file": "rahimxon-1.mp3",
+      "seconds": 5.42
+    },
+    {
+      "file": "rahimxon-2.mp3",
+      "seconds": 4.3
+    },
+    {
+      "file": "rahimxon-3.mp3",
+      "seconds": 11.18
+    }
+  ],
+  "olloquli": [
+    {
+      "file": "olloquli-0.mp3",
+      "seconds": 4.92
+    },
+    {
+      "file": "olloquli-1.mp3",
+      "seconds": 10.15
+    },
+    {
+      "file": "olloquli-2.mp3",
+      "seconds": 8.86
+    },
+    {
+      "file": "olloquli-3.mp3",
+      "seconds": 9
+    }
+  ],
+  "hudud": [
+    {
+      "file": "hudud-0.mp3",
+      "seconds": 10.1
+    },
+    {
+      "file": "hudud-1.mp3",
+      "seconds": 9.84
+    },
+    {
+      "file": "hudud-2.mp3",
+      "seconds": 10.63
+    },
+    {
+      "file": "hudud-3.mp3",
+      "seconds": 4.66
+    }
+  ],
+  "tizim": [
+    {
+      "file": "tizim-0.mp3",
+      "seconds": 8.78
+    },
+    {
+      "file": "tizim-1.mp3",
+      "seconds": 10.37
+    },
+    {
+      "file": "tizim-2.mp3",
+      "seconds": 8.02
+    },
+    {
+      "file": "tizim-3.mp3",
+      "seconds": 9.14
+    }
+  ],
+  "xojalik": [
+    {
+      "file": "xojalik-0.mp3",
+      "seconds": 10.3
+    },
+    {
+      "file": "xojalik-1.mp3",
+      "seconds": 9.5
+    },
+    {
+      "file": "xojalik-2.mp3",
+      "seconds": 7.27
+    },
+    {
+      "file": "xojalik-3.mp3",
+      "seconds": 8.5
+    }
+  ],
+  "savdo": [
+    {
+      "file": "savdo-0.mp3",
+      "seconds": 8.42
+    },
+    {
+      "file": "savdo-1.mp3",
+      "seconds": 7.18
+    },
+    {
+      "file": "savdo-2.mp3",
+      "seconds": 8.52
+    },
+    {
+      "file": "savdo-3.mp3",
+      "seconds": 4.97
+    }
+  ],
+  "madaniyat": [
+    {
+      "file": "madaniyat-0.mp3",
+      "seconds": 9.22
+    },
+    {
+      "file": "madaniyat-1.mp3",
+      "seconds": 10.01
+    },
+    {
+      "file": "madaniyat-2.mp3",
+      "seconds": 7.7
+    },
+    {
+      "file": "madaniyat-3.mp3",
+      "seconds": 7.3
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "sherdor": {
+    "license": "CC BY 3.0",
+    "artist": "Nikolaus",
+    "page": "https://commons.wikimedia.org/wiki/File:Registan_-_Sherdor_madrasa.jpg"
+  },
+  "tillakori": {
+    "license": "CC0",
+    "artist": "Bernard Gagnon",
+    "page": "https://commons.wikimedia.org/wiki/File:Tilya-Kori_Madrasa_01.jpg"
+  },
+  "devonbegi": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Mario J. Schwaiger",
+    "page": "https://commons.wikimedia.org/wiki/File:Nadir_Divan-Beghi_Madrassah.JPG"
+  },
+  "imomquli": {
+    "license": "Public domain",
+    "artist": "Musavvir",
+    "page": "https://commons.wikimedia.org/wiki/File:Imamquli-khan.jpg"
+  },
+  "subhonquli": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Natasha Khaitan",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Subhan_Quli_Khan_-_Deccan_Painting_19th_century.jpg"
+  },
+  "nodirshoh": {
+    "license": "Public domain",
+    "artist": "Bahram",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Nadir_Shah.jpg"
+  },
+  "labihovuz": {
+    "license": "CC0",
+    "artist": "Miss Kamola",
+    "page": "https://commons.wikimedia.org/wiki/File:Labi_Hovuz_ansambli.jpg"
+  }
+}

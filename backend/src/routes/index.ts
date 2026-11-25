@@ -19,13 +19,16 @@ import { virtualRouter } from '../modules/virtual-museum/virtual.routes';
 
 export const apiRouter = Router();
 
-// SELECT 1 — tashqi ping (UptimeRobot) Neon'ni ham uyg'oq tutadi. Baza javob bermasa ham 200 qaytadi:
-// 503 bo'lsa Render servisni nosog'lom deb qayta ishga tushirishi mumkin.
-apiRouter.get('/health', async (_req, res) => {
-  const db = await prisma.$queryRaw`SELECT 1`.then(
-    () => 'up',
-    () => 'down',
-  );
+// Standart holatda bazaga SELECT 1 yuborilmaydi: keep-alive / Render health pinglari Neon'ni doim uyg'oq
+// ushlab, oylik compute kvotasini (100 CU-hrs) tugatib qo'ymasligi uchun. Baza holatini ko'rish uchun: ?db=1
+apiRouter.get('/health', async (req, res) => {
+  const checkDb = req.query.db === '1' || req.query.db === 'true';
+  const db = checkDb
+    ? await prisma.$queryRaw`SELECT 1`.then(
+        () => 'up',
+        () => 'down',
+      )
+    : 'skipped';
   res.json({ data: { status: 'ok', db, time: new Date().toISOString() } });
 });
 apiRouter.use('/auth', authRouter);

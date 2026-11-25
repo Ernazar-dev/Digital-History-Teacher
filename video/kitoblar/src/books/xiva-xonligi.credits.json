@@ -1,0 +1,42 @@
+{
+  "kalta": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalta_Minor_01.jpg"
+  },
+  "juma": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Juma_Mosque_(Khiva)_01.jpg"
+  },
+  "islomxoja": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Akka005",
+    "page": "https://commons.wikimedia.org/wiki/File:Khiva._Minaret_Islam_Khoja.jpg"
+  },
+  "kunyaark": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Gregor Rom",
+    "page": "https://commons.wikimedia.org/wiki/File:Konya_Ark.jpg"
+  },
+  "darvoza": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Itchan_Kala_west_gate.jpg"
+  },
+  "madrasa": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Adam Harangozó",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohammed_Rahim_Khan_madrasa_from_outside.jpg"
+  },
+  "saroy": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Davide Mauro",
+    "page": "https://commons.wikimedia.org/wiki/File:Nurullabay%27s_palace_02.jpg"
+  },
+  "devor": {
+    "license": "CC BY-SA 2.0",
+    "artist": "Fulvio Spada from Torino, Italy",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_the_city_walls,_Khiva_(4934484894).jpg"
+  }
+}

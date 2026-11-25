@@ -1,0 +1,42 @@
+{
+  "saroy": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Khudayar_Khan.jpg"
+  },
+  "jome": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Gate_of_Jami_Mosque,_Kokand.jpg"
+  },
+  "minora": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Jami_Mosque_minaret,_Kokand.jpg"
+  },
+  "dahma": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Dakhma-i-Chakhan_Mausoleum_03.jpg"
+  },
+  "modari": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Modari_Khan_Mausoleum_02.jpg"
+  },
+  "kukaldosh": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Adam Harangozó",
+    "page": "https://commons.wikimedia.org/wiki/File:Kukeldash_Madrasah_in_Tashkent.jpg"
+  },
+  "chorsu": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Adam Harangozó",
+    "page": "https://commons.wikimedia.org/wiki/File:Chorsu_Bazaar_in_Tashkent_2.jpg"
+  },
+  "ipak": {
+    "license": "CC BY 2.0",
+    "artist": "upyernoz from Haverford, USA",
+    "page": "https://commons.wikimedia.org/wiki/File:Yodgorlik_Silk_Factory,_Margilan_(497109).jpg"
+  }
+}

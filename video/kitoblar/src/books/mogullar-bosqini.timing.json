@@ -1,0 +1,220 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 4.03
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 6.22
+    }
+  ],
+  "chingiz": [
+    {
+      "file": "chingiz-0.mp3",
+      "seconds": 9.6
+    },
+    {
+      "file": "chingiz-1.mp3",
+      "seconds": 5.59
+    },
+    {
+      "file": "chingiz-2.mp3",
+      "seconds": 8.23
+    },
+    {
+      "file": "chingiz-3.mp3",
+      "seconds": 8.98
+    },
+    {
+      "file": "chingiz-4.mp3",
+      "seconds": 5.26
+    }
+  ],
+  "otror": [
+    {
+      "file": "otror-0.mp3",
+      "seconds": 6.6
+    },
+    {
+      "file": "otror-1.mp3",
+      "seconds": 4.87
+    },
+    {
+      "file": "otror-2.mp3",
+      "seconds": 7.54
+    },
+    {
+      "file": "otror-3.mp3",
+      "seconds": 5.83
+    },
+    {
+      "file": "otror-4.mp3",
+      "seconds": 6.34
+    }
+  ],
+  "weakness": [
+    {
+      "file": "weakness-0.mp3",
+      "seconds": 6.12
+    },
+    {
+      "file": "weakness-1.mp3",
+      "seconds": 8.06
+    },
+    {
+      "file": "weakness-2.mp3",
+      "seconds": 7.42
+    },
+    {
+      "file": "weakness-3.mp3",
+      "seconds": 5.02
+    },
+    {
+      "file": "weakness-4.mp3",
+      "seconds": 6.89
+    }
+  ],
+  "invasion": [
+    {
+      "file": "invasion-0.mp3",
+      "seconds": 8.62
+    },
+    {
+      "file": "invasion-1.mp3",
+      "seconds": 6.84
+    },
+    {
+      "file": "invasion-2.mp3",
+      "seconds": 4.87
+    },
+    {
+      "file": "invasion-3.mp3",
+      "seconds": 7.42
+    },
+    {
+      "file": "invasion-4.mp3",
+      "seconds": 4.25
+    }
+  ],
+  "kubro": [
+    {
+      "file": "kubro-0.mp3",
+      "seconds": 7.58
+    },
+    {
+      "file": "kubro-1.mp3",
+      "seconds": 4.25
+    },
+    {
+      "file": "kubro-2.mp3",
+      "seconds": 4.2
+    },
+    {
+      "file": "kubro-3.mp3",
+      "seconds": 3.72
+    }
+  ],
+  "jaloliddin": [
+    {
+      "file": "jaloliddin-0.mp3",
+      "seconds": 7.22
+    },
+    {
+      "file": "jaloliddin-1.mp3",
+      "seconds": 7.06
+    },
+    {
+      "file": "jaloliddin-2.mp3",
+      "seconds": 7.49
+    },
+    {
+      "file": "jaloliddin-3.mp3",
+      "seconds": 6.53
+    },
+    {
+      "file": "jaloliddin-4.mp3",
+      "seconds": 6.17
+    }
+  ],
+  "memory": [
+    {
+      "file": "memory-0.mp3",
+      "seconds": 7.44
+    },
+    {
+      "file": "memory-1.mp3",
+      "seconds": 5.9
+    },
+    {
+      "file": "memory-2.mp3",
+      "seconds": 5.78
+    }
+  ],
+  "chigatoy": [
+    {
+      "file": "chigatoy-0.mp3",
+      "seconds": 9.86
+    },
+    {
+      "file": "chigatoy-1.mp3",
+      "seconds": 8.23
+    },
+    {
+      "file": "chigatoy-2.mp3",
+      "seconds": 8.09
+    },
+    {
+      "file": "chigatoy-3.mp3",
+      "seconds": 6.74
+    }
+  ],
+  "tarobiy": [
+    {
+      "file": "tarobiy-0.mp3",
+      "seconds": 9.31
+    },
+    {
+      "file": "tarobiy-1.mp3",
+      "seconds": 7.58
+    },
+    {
+      "file": "tarobiy-2.mp3",
+      "seconds": 7.85
+    }
+  ],
+  "culture": [
+    {
+      "file": "culture-0.mp3",
+      "seconds": 8.45
+    },
+    {
+      "file": "culture-1.mp3",
+      "seconds": 7.2
+    },
+    {
+      "file": "culture-2.mp3",
+      "seconds": 6.72
+    }
+  ],
+  "results": [
+    {
+      "file": "results-0.mp3",
+      "seconds": 6.62
+    },
+    {
+      "file": "results-1.mp3",
+      "seconds": 8.64
+    },
+    {
+      "file": "results-2.mp3",
+      "seconds": 7.15
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}

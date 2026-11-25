@@ -1,0 +1,252 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 3.67
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 5.93
+    }
+  ],
+  "qadimgi": [
+    {
+      "file": "qadimgi-0.mp3",
+      "seconds": 8.62
+    },
+    {
+      "file": "qadimgi-1.mp3",
+      "seconds": 6.29
+    },
+    {
+      "file": "qadimgi-2.mp3",
+      "seconds": 8.59
+    },
+    {
+      "file": "qadimgi-3.mp3",
+      "seconds": 9.34
+    }
+  ],
+  "lojuvard": [
+    {
+      "file": "lojuvard-0.mp3",
+      "seconds": 6.24
+    },
+    {
+      "file": "lojuvard-1.mp3",
+      "seconds": 6.14
+    },
+    {
+      "file": "lojuvard-2.mp3",
+      "seconds": 7.49
+    },
+    {
+      "file": "lojuvard-3.mp3",
+      "seconds": 7.22
+    }
+  ],
+  "bronza": [
+    {
+      "file": "bronza-0.mp3",
+      "seconds": 9.58
+    },
+    {
+      "file": "bronza-1.mp3",
+      "seconds": 10.99
+    },
+    {
+      "file": "bronza-2.mp3",
+      "seconds": 9.34
+    },
+    {
+      "file": "bronza-3.mp3",
+      "seconds": 4.85
+    }
+  ],
+  "antik": [
+    {
+      "file": "antik-0.mp3",
+      "seconds": 9.43
+    },
+    {
+      "file": "antik-1.mp3",
+      "seconds": 5.95
+    },
+    {
+      "file": "antik-2.mp3",
+      "seconds": 5.78
+    },
+    {
+      "file": "antik-3.mp3",
+      "seconds": 8.86
+    }
+  ],
+  "ipak": [
+    {
+      "file": "ipak-0.mp3",
+      "seconds": 7.51
+    },
+    {
+      "file": "ipak-1.mp3",
+      "seconds": 6.43
+    },
+    {
+      "file": "ipak-2.mp3",
+      "seconds": 7.49
+    },
+    {
+      "file": "ipak-3.mp3",
+      "seconds": 6.46
+    }
+  ],
+  "shakllanish": [
+    {
+      "file": "shakllanish-0.mp3",
+      "seconds": 7.54
+    },
+    {
+      "file": "shakllanish-1.mp3",
+      "seconds": 7.82
+    },
+    {
+      "file": "shakllanish-2.mp3",
+      "seconds": 9.29
+    },
+    {
+      "file": "shakllanish-3.mp3",
+      "seconds": 10.37
+    }
+  ],
+  "tarmoqlar": [
+    {
+      "file": "tarmoqlar-0.mp3",
+      "seconds": 9.94
+    },
+    {
+      "file": "tarmoqlar-1.mp3",
+      "seconds": 5.38
+    },
+    {
+      "file": "tarmoqlar-2.mp3",
+      "seconds": 7.15
+    },
+    {
+      "file": "tarmoqlar-3.mp3",
+      "seconds": 6.58
+    }
+  ],
+  "zanjir": [
+    {
+      "file": "zanjir-0.mp3",
+      "seconds": 10.97
+    },
+    {
+      "file": "zanjir-1.mp3",
+      "seconds": 9.05
+    },
+    {
+      "file": "zanjir-2.mp3",
+      "seconds": 5.88
+    },
+    {
+      "file": "zanjir-3.mp3",
+      "seconds": 8.83
+    }
+  ],
+  "infratuzilma": [
+    {
+      "file": "infratuzilma-0.mp3",
+      "seconds": 5.66
+    },
+    {
+      "file": "infratuzilma-1.mp3",
+      "seconds": 6.38
+    },
+    {
+      "file": "infratuzilma-2.mp3",
+      "seconds": 6.96
+    },
+    {
+      "file": "infratuzilma-3.mp3",
+      "seconds": 5.52
+    }
+  ],
+  "savdo": [
+    {
+      "file": "savdo-0.mp3",
+      "seconds": 9.12
+    },
+    {
+      "file": "savdo-1.mp3",
+      "seconds": 8.64
+    },
+    {
+      "file": "savdo-2.mp3",
+      "seconds": 5.33
+    },
+    {
+      "file": "savdo-3.mp3",
+      "seconds": 12
+    }
+  ],
+  "ortaasr": [
+    {
+      "file": "ortaasr-0.mp3",
+      "seconds": 8.95
+    },
+    {
+      "file": "ortaasr-1.mp3",
+      "seconds": 6.94
+    },
+    {
+      "file": "ortaasr-2.mp3",
+      "seconds": 12.7
+    },
+    {
+      "file": "ortaasr-3.mp3",
+      "seconds": 4.75
+    }
+  ],
+  "mogul": [
+    {
+      "file": "mogul-0.mp3",
+      "seconds": 8.9
+    },
+    {
+      "file": "mogul-1.mp3",
+      "seconds": 10.85
+    },
+    {
+      "file": "mogul-2.mp3",
+      "seconds": 6.72
+    },
+    {
+      "file": "mogul-3.mp3",
+      "seconds": 5.95
+    }
+  ],
+  "hozirgi": [
+    {
+      "file": "hozirgi-0.mp3",
+      "seconds": 7.15
+    },
+    {
+      "file": "hozirgi-1.mp3",
+      "seconds": 7.49
+    },
+    {
+      "file": "hozirgi-2.mp3",
+      "seconds": 12.6
+    },
+    {
+      "file": "hozirgi-3.mp3",
+      "seconds": 9.58
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 5.06
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 6.02
+    }
+  ],
+  "rise": [
+    {
+      "file": "rise-0.mp3",
+      "seconds": 9
+    },
+    {
+      "file": "rise-1.mp3",
+      "seconds": 6.6
+    },
+    {
+      "file": "rise-2.mp3",
+      "seconds": 7.54
+    },
+    {
+      "file": "rise-3.mp3",
+      "seconds": 6.58
+    }
+  ],
+  "rahim": [
+    {
+      "file": "rahim-0.mp3",
+      "seconds": 9.65
+    },
+    {
+      "file": "rahim-1.mp3",
+      "seconds": 7.46
+    },
+    {
+      "file": "rahim-2.mp3",
+      "seconds": 9.17
+    },
+    {
+      "file": "rahim-3.mp3",
+      "seconds": 9.19
+    }
+  ],
+  "shohmurod": [
+    {
+      "file": "shohmurod-0.mp3",
+      "seconds": 11.88
+    },
+    {
+      "file": "shohmurod-1.mp3",
+      "seconds": 6.14
+    },
+    {
+      "file": "shohmurod-2.mp3",
+      "seconds": 5.5
+    },
+    {
+      "file": "shohmurod-3.mp3",
+      "seconds": 4.3
+    },
+    {
+      "file": "shohmurod-4.mp3",
+      "seconds": 6.53
+    }
+  ],
+  "haydar": [
+    {
+      "file": "haydar-0.mp3",
+      "seconds": 6.26
+    },
+    {
+      "file": "haydar-1.mp3",
+      "seconds": 6.05
+    },
+    {
+      "file": "haydar-2.mp3",
+      "seconds": 7.75
+    },
+    {
+      "file": "haydar-3.mp3",
+      "seconds": 9.22
+    }
+  ],
+  "nasrullo": [
+    {
+      "file": "nasrullo-0.mp3",
+      "seconds": 7.49
+    },
+    {
+      "file": "nasrullo-1.mp3",
+      "seconds": 13.97
+    },
+    {
+      "file": "nasrullo-2.mp3",
+      "seconds": 4.03
+    },
+    {
+      "file": "nasrullo-3.mp3",
+      "seconds": 6.7
+    },
+    {
+      "file": "nasrullo-4.mp3",
+      "seconds": 7.39
+    }
+  ],
+  "rivalry": [
+    {
+      "file": "rivalry-0.mp3",
+      "seconds": 5.18
+    },
+    {
+      "file": "rivalry-1.mp3",
+      "seconds": 5.71
+    },
+    {
+      "file": "rivalry-2.mp3",
+      "seconds": 8.69
+    },
+    {
+      "file": "rivalry-3.mp3",
+      "seconds": 5.23
+    }
+  ],
+  "territory": [
+    {
+      "file": "territory-0.mp3",
+      "seconds": 11.16
+    },
+    {
+      "file": "territory-1.mp3",
+      "seconds": 7.56
+    },
+    {
+      "file": "territory-2.mp3",
+      "seconds": 5.4
+    },
+    {
+      "file": "territory-3.mp3",
+      "seconds": 7.34
+    },
+    {
+      "file": "territory-4.mp3",
+      "seconds": 4.73
+    }
+  ],
+  "government": [
+    {
+      "file": "government-0.mp3",
+      "seconds": 7.66
+    },
+    {
+      "file": "government-1.mp3",
+      "seconds": 7.99
+    },
+    {
+      "file": "government-2.mp3",
+      "seconds": 6.7
+    },
+    {
+      "file": "government-3.mp3",
+      "seconds": 7.61
+    }
+  ],
+  "economy": [
+    {
+      "file": "economy-0.mp3",
+      "seconds": 8.4
+    },
+    {
+      "file": "economy-1.mp3",
+      "seconds": 8.21
+    },
+    {
+      "file": "economy-2.mp3",
+      "seconds": 5.69
+    },
+    {
+      "file": "economy-3.mp3",
+      "seconds": 7.42
+    }
+  ],
+  "culture": [
+    {
+      "file": "culture-0.mp3",
+      "seconds": 7.61
+    },
+    {
+      "file": "culture-1.mp3",
+      "seconds": 9.94
+    },
+    {
+      "file": "culture-2.mp3",
+      "seconds": 9.58
+    },
+    {
+      "file": "culture-3.mp3",
+      "seconds": 4.9
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}

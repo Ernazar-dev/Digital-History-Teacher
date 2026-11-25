@@ -1,0 +1,37 @@
+{
+  "ayaz": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayaz-Kala_03.jpg"
+  },
+  "mizdakhan": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Erik Albers",
+    "page": "https://commons.wikimedia.org/wiki/File:Necropolis_Mizdakhan_02.JPG"
+  },
+  "savitskiy": {
+    "license": "CC0",
+    "artist": "Ayzadarich",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Karakalpakstan_State_Museum_of_Art_named_after_I.V._Savitsky.jpg"
+  },
+  "moynoq": {
+    "license": "CC BY 2.0",
+    "artist": "Arian Zwegers",
+    "page": "https://commons.wikimedia.org/wiki/File:Moynaq,_Aral_Sea_(6226807306).jpg"
+  },
+  "amudaryo": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Panpanchik",
+    "page": "https://commons.wikimedia.org/wiki/File:Amu_Darya_River_near_the_border_Uzbekistan_02.jpg"
+  },
+  "toprak": {
+    "license": "CC0",
+    "artist": "Bernard Gagnon",
+    "page": "https://commons.wikimedia.org/wiki/File:Toprak-Kala_01.jpg"
+  },
+  "chilpyk": {
+    "license": "CC BY-SA 2.0",
+    "artist": "Bruce Allardice",
+    "page": "https://commons.wikimedia.org/wiki/File:Karakalpakstan_Chilpyk_Tower_of_Silence_(dakhma)_1st_cent_BCE-1st_cent_CE_Zoroastrian_(4).jpg"
+  }
+}

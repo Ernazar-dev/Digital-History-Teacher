@@ -1,0 +1,62 @@
+{
+  "somoniy-maqbara": {
+    "license": "CC BY-SA 3.0",
+    "artist": "Hylgeriak / Wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:Samanid_mausoleum_bukhara.jpg"
+  },
+  "kalon-minora": {
+    "license": "CC0",
+    "artist": "Bgag",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalan_Minaret_01.jpg"
+  },
+  "vobkent-minora": {
+    "license": "CC0",
+    "artist": "FineCreatures",
+    "page": "https://commons.wikimedia.org/wiki/File:Tilework_detail,_Vobkent_Minaret,_c_1198.jpg"
+  },
+  "mahmud-fil": {
+    "license": "Public domain",
+    "artist": "14th century Persian painter",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahmud_of_Ghazni_on_an_elephant.jpg"
+  },
+  "mahmud-qala": {
+    "license": "Public domain",
+    "artist": "Rashid al-Din",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahmud_captures_the_fort_of_Asi.jpg"
+  },
+  "ibn-sino": {
+    "license": "CC BY 4.0",
+    "artist": "Muntadher Saleh",
+    "page": "https://commons.wikimedia.org/wiki/File:Ibn-Sina.jpg"
+  },
+  "beruniy": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Michel Bakni",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Biruni_Portrait.jpg"
+  },
+  "nizomulmulk": {
+    "license": "GFDL",
+    "artist": "aboroumand",
+    "page": "https://commons.wikimedia.org/wiki/File:Nizam_al-Mulk_tomb_2.JPG"
+  },
+  "saljuq-xarita": {
+    "license": "CC BY-SA 4.0",
+    "artist": "Cupzz7",
+    "page": "https://commons.wikimedia.org/wiki/File:Seljuk_Empire_over_relief_map_(standalone).jpg"
+  },
+  "gaznaviy-xarita": {
+    "license": "CC BY-SA 4.0",
+    "artist": "A.person",
+    "page": "https://commons.wikimedia.org/wiki/File:Ghaznavid_empire_1100_ad.jpg"
+  },
+  "gurganj": {
+    "license": "CC BY-SA 3.0 igo",
+    "artist": "Roland Lin",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunya-Urgench-130384.jpg"
+  },
+  "mahmud-ilekxon": {
+    "license": "Public domain",
+    "artist": "14th century Persian painter",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Kara-Khanid_ruler_Ilig_Khan_on_horse_submitting_to_Mahmud_of_Ghazni_riding_an_elephant,_Persian_painting,_1306-14.jpg"
+  }
+}

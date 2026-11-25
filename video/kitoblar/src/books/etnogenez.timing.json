@@ -1,0 +1,206 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 2.59
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 5.35
+    }
+  ],
+  "theory": [
+    {
+      "file": "theory-0.mp3",
+      "seconds": 8.54
+    },
+    {
+      "file": "theory-1.mp3",
+      "seconds": 7.51
+    },
+    {
+      "file": "theory-2.mp3",
+      "seconds": 6.02
+    },
+    {
+      "file": "theory-3.mp3",
+      "seconds": 7.44
+    }
+  ],
+  "concepts": [
+    {
+      "file": "concepts-0.mp3",
+      "seconds": 8.74
+    },
+    {
+      "file": "concepts-1.mp3",
+      "seconds": 4.56
+    },
+    {
+      "file": "concepts-2.mp3",
+      "seconds": 6.5
+    },
+    {
+      "file": "concepts-3.mp3",
+      "seconds": 6.02
+    }
+  ],
+  "migrations": [
+    {
+      "file": "migrations-0.mp3",
+      "seconds": 5.42
+    },
+    {
+      "file": "migrations-1.mp3",
+      "seconds": 6.74
+    },
+    {
+      "file": "migrations-2.mp3",
+      "seconds": 4.22
+    },
+    {
+      "file": "migrations-3.mp3",
+      "seconds": 6.77
+    }
+  ],
+  "aryans": [
+    {
+      "file": "aryans-0.mp3",
+      "seconds": 6
+    },
+    {
+      "file": "aryans-1.mp3",
+      "seconds": 4.42
+    },
+    {
+      "file": "aryans-2.mp3",
+      "seconds": 7.03
+    },
+    {
+      "file": "aryans-3.mp3",
+      "seconds": 6.26
+    },
+    {
+      "file": "aryans-4.mp3",
+      "seconds": 6.62
+    }
+  ],
+  "sintez": [
+    {
+      "file": "sintez-0.mp3",
+      "seconds": 8.14
+    },
+    {
+      "file": "sintez-1.mp3",
+      "seconds": 7.42
+    },
+    {
+      "file": "sintez-2.mp3",
+      "seconds": 6.77
+    }
+  ],
+  "ancient": [
+    {
+      "file": "ancient-0.mp3",
+      "seconds": 9.96
+    },
+    {
+      "file": "ancient-1.mp3",
+      "seconds": 5.98
+    },
+    {
+      "file": "ancient-2.mp3",
+      "seconds": 9.31
+    },
+    {
+      "file": "ancient-3.mp3",
+      "seconds": 7.7
+    }
+  ],
+  "turks": [
+    {
+      "file": "turks-0.mp3",
+      "seconds": 8.57
+    },
+    {
+      "file": "turks-1.mp3",
+      "seconds": 7.97
+    },
+    {
+      "file": "turks-2.mp3",
+      "seconds": 7.18
+    },
+    {
+      "file": "turks-3.mp3",
+      "seconds": 6.82
+    },
+    {
+      "file": "turks-4.mp3",
+      "seconds": 6.89
+    }
+  ],
+  "uzbek-formation": [
+    {
+      "file": "uzbek-formation-0.mp3",
+      "seconds": 8.57
+    },
+    {
+      "file": "uzbek-formation-1.mp3",
+      "seconds": 5.76
+    },
+    {
+      "file": "uzbek-formation-2.mp3",
+      "seconds": 11.62
+    },
+    {
+      "file": "uzbek-formation-3.mp3",
+      "seconds": 7.42
+    }
+  ],
+  "ethnonym": [
+    {
+      "file": "ethnonym-0.mp3",
+      "seconds": 9.6
+    },
+    {
+      "file": "ethnonym-1.mp3",
+      "seconds": 7.2
+    },
+    {
+      "file": "ethnonym-2.mp3",
+      "seconds": 6.14
+    },
+    {
+      "file": "ethnonym-3.mp3",
+      "seconds": 6.38
+    },
+    {
+      "file": "ethnonym-4.mp3",
+      "seconds": 9.24
+    }
+  ],
+  "meaning": [
+    {
+      "file": "meaning-0.mp3",
+      "seconds": 6.53
+    },
+    {
+      "file": "meaning-1.mp3",
+      "seconds": 6.43
+    },
+    {
+      "file": "meaning-2.mp3",
+      "seconds": 7.94
+    },
+    {
+      "file": "meaning-3.mp3",
+      "seconds": 8.3
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}

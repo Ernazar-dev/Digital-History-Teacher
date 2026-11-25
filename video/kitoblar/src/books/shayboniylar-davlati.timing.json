@@ -1,0 +1,188 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 4.58
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 5.3
+    }
+  ],
+  "origin": [
+    {
+      "file": "origin-0.mp3",
+      "seconds": 9.74
+    },
+    {
+      "file": "origin-1.mp3",
+      "seconds": 12.07
+    },
+    {
+      "file": "origin-2.mp3",
+      "seconds": 9.48
+    }
+  ],
+  "conquests": [
+    {
+      "file": "conquests-0.mp3",
+      "seconds": 8.04
+    },
+    {
+      "file": "conquests-1.mp3",
+      "seconds": 7.82
+    },
+    {
+      "file": "conquests-2.mp3",
+      "seconds": 4.87
+    },
+    {
+      "file": "conquests-3.mp3",
+      "seconds": 5.95
+    },
+    {
+      "file": "conquests-4.mp3",
+      "seconds": 7.39
+    }
+  ],
+  "marv": [
+    {
+      "file": "marv-0.mp3",
+      "seconds": 12
+    },
+    {
+      "file": "marv-1.mp3",
+      "seconds": 5.02
+    },
+    {
+      "file": "marv-2.mp3",
+      "seconds": 8.23
+    },
+    {
+      "file": "marv-3.mp3",
+      "seconds": 11.71
+    },
+    {
+      "file": "marv-4.mp3",
+      "seconds": 6.72
+    }
+  ],
+  "ubaydulla": [
+    {
+      "file": "ubaydulla-0.mp3",
+      "seconds": 7.42
+    },
+    {
+      "file": "ubaydulla-1.mp3",
+      "seconds": 8.81
+    },
+    {
+      "file": "ubaydulla-2.mp3",
+      "seconds": 4.25
+    },
+    {
+      "file": "ubaydulla-3.mp3",
+      "seconds": 8.06
+    }
+  ],
+  "abdullaxon": [
+    {
+      "file": "abdullaxon-0.mp3",
+      "seconds": 8.38
+    },
+    {
+      "file": "abdullaxon-1.mp3",
+      "seconds": 13.56
+    },
+    {
+      "file": "abdullaxon-2.mp3",
+      "seconds": 5.83
+    },
+    {
+      "file": "abdullaxon-3.mp3",
+      "seconds": 8.62
+    },
+    {
+      "file": "abdullaxon-4.mp3",
+      "seconds": 7.15
+    }
+  ],
+  "foreign": [
+    {
+      "file": "foreign-0.mp3",
+      "seconds": 6.1
+    },
+    {
+      "file": "foreign-1.mp3",
+      "seconds": 14.09
+    },
+    {
+      "file": "foreign-2.mp3",
+      "seconds": 9.72
+    },
+    {
+      "file": "foreign-3.mp3",
+      "seconds": 6.82
+    }
+  ],
+  "government": [
+    {
+      "file": "government-0.mp3",
+      "seconds": 9.12
+    },
+    {
+      "file": "government-1.mp3",
+      "seconds": 6.46
+    },
+    {
+      "file": "government-2.mp3",
+      "seconds": 9.34
+    },
+    {
+      "file": "government-3.mp3",
+      "seconds": 7.82
+    }
+  ],
+  "economy": [
+    {
+      "file": "economy-0.mp3",
+      "seconds": 7.39
+    },
+    {
+      "file": "economy-1.mp3",
+      "seconds": 5.38
+    },
+    {
+      "file": "economy-2.mp3",
+      "seconds": 10.39
+    },
+    {
+      "file": "economy-3.mp3",
+      "seconds": 9.43
+    }
+  ],
+  "culture": [
+    {
+      "file": "culture-0.mp3",
+      "seconds": 9.91
+    },
+    {
+      "file": "culture-1.mp3",
+      "seconds": 10.32
+    },
+    {
+      "file": "culture-2.mp3",
+      "seconds": 9.82
+    },
+    {
+      "file": "culture-3.mp3",
+      "seconds": 5.98
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}

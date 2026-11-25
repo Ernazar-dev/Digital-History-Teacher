@@ -1,0 +1,252 @@
+{
+  "title": [
+    {
+      "file": "title-0.mp3",
+      "seconds": 7.15
+    },
+    {
+      "file": "title-1.mp3",
+      "seconds": 5.66
+    }
+  ],
+  "concept": [
+    {
+      "file": "concept-0.mp3",
+      "seconds": 9.17
+    },
+    {
+      "file": "concept-1.mp3",
+      "seconds": 6.19
+    },
+    {
+      "file": "concept-2.mp3",
+      "seconds": 6.07
+    },
+    {
+      "file": "concept-3.mp3",
+      "seconds": 7.75
+    }
+  ],
+  "factors": [
+    {
+      "file": "factors-0.mp3",
+      "seconds": 9.14
+    },
+    {
+      "file": "factors-1.mp3",
+      "seconds": 6.89
+    },
+    {
+      "file": "factors-2.mp3",
+      "seconds": 7.39
+    },
+    {
+      "file": "factors-3.mp3",
+      "seconds": 11.23
+    }
+  ],
+  "baytulhikma": [
+    {
+      "file": "baytulhikma-0.mp3",
+      "seconds": 8.28
+    },
+    {
+      "file": "baytulhikma-1.mp3",
+      "seconds": 11.14
+    },
+    {
+      "file": "baytulhikma-2.mp3",
+      "seconds": 10.06
+    },
+    {
+      "file": "baytulhikma-3.mp3",
+      "seconds": 10.51
+    }
+  ],
+  "education": [
+    {
+      "file": "education-0.mp3",
+      "seconds": 5.88
+    },
+    {
+      "file": "education-1.mp3",
+      "seconds": 7.61
+    },
+    {
+      "file": "education-2.mp3",
+      "seconds": 10.01
+    },
+    {
+      "file": "education-3.mp3",
+      "seconds": 7.56
+    }
+  ],
+  "allomalar": [
+    {
+      "file": "allomalar-0.mp3",
+      "seconds": 8.06
+    },
+    {
+      "file": "allomalar-1.mp3",
+      "seconds": 10.13
+    },
+    {
+      "file": "allomalar-2.mp3",
+      "seconds": 11.81
+    },
+    {
+      "file": "allomalar-3.mp3",
+      "seconds": 9.62
+    }
+  ],
+  "beruniy": [
+    {
+      "file": "beruniy-0.mp3",
+      "seconds": 8.98
+    },
+    {
+      "file": "beruniy-1.mp3",
+      "seconds": 6.26
+    },
+    {
+      "file": "beruniy-2.mp3",
+      "seconds": 8.4
+    },
+    {
+      "file": "beruniy-3.mp3",
+      "seconds": 9.38
+    }
+  ],
+  "ibnsino": [
+    {
+      "file": "ibnsino-0.mp3",
+      "seconds": 6.5
+    },
+    {
+      "file": "ibnsino-1.mp3",
+      "seconds": 5.86
+    },
+    {
+      "file": "ibnsino-2.mp3",
+      "seconds": 8.69
+    },
+    {
+      "file": "ibnsino-3.mp3",
+      "seconds": 10.63
+    }
+  ],
+  "adabiyot": [
+    {
+      "file": "adabiyot-0.mp3",
+      "seconds": 8.59
+    },
+    {
+      "file": "adabiyot-1.mp3",
+      "seconds": 11.47
+    },
+    {
+      "file": "adabiyot-2.mp3",
+      "seconds": 11.35
+    },
+    {
+      "file": "adabiyot-3.mp3",
+      "seconds": 4.94
+    }
+  ],
+  "mamun": [
+    {
+      "file": "mamun-0.mp3",
+      "seconds": 6.91
+    },
+    {
+      "file": "mamun-1.mp3",
+      "seconds": 9.48
+    },
+    {
+      "file": "mamun-2.mp3",
+      "seconds": 11.59
+    },
+    {
+      "file": "mamun-3.mp3",
+      "seconds": 11.5
+    }
+  ],
+  "islom": [
+    {
+      "file": "islom-0.mp3",
+      "seconds": 11.06
+    },
+    {
+      "file": "islom-1.mp3",
+      "seconds": 13.08
+    },
+    {
+      "file": "islom-2.mp3",
+      "seconds": 10.01
+    },
+    {
+      "file": "islom-3.mp3",
+      "seconds": 5.14
+    }
+  ],
+  "tasavvuf": [
+    {
+      "file": "tasavvuf-0.mp3",
+      "seconds": 7.32
+    },
+    {
+      "file": "tasavvuf-1.mp3",
+      "seconds": 6.22
+    },
+    {
+      "file": "tasavvuf-2.mp3",
+      "seconds": 9.86
+    },
+    {
+      "file": "tasavvuf-3.mp3",
+      "seconds": 9.67
+    }
+  ],
+  "memorchilik": [
+    {
+      "file": "memorchilik-0.mp3",
+      "seconds": 9.05
+    },
+    {
+      "file": "memorchilik-1.mp3",
+      "seconds": 6.77
+    },
+    {
+      "file": "memorchilik-2.mp3",
+      "seconds": 6.02
+    },
+    {
+      "file": "memorchilik-3.mp3",
+      "seconds": 7.1
+    }
+  ],
+  "meros": [
+    {
+      "file": "meros-0.mp3",
+      "seconds": 7.1
+    },
+    {
+      "file": "meros-1.mp3",
+      "seconds": 9.14
+    },
+    {
+      "file": "meros-2.mp3",
+      "seconds": 9.14
+    },
+    {
+      "file": "meros-3.mp3",
+      "seconds": 9.17
+    }
+  ],
+  "outro": [
+    {
+      "file": "outro-0.mp3",
+      "seconds": 10.37
+    }
+  ]
+}
