@@ -24,7 +24,8 @@ export default function MessagesPage() {
     queryKey: ['messages', filter, page],
     queryFn: () => messagesService.list({ page, pageSize: PAGE_SIZE, unread: filter === 'unread' }),
   });
-  const unread = useQuery({ queryKey: ['messages', 'unread-count'], queryFn: messagesService.unreadCount, refetchInterval: 60_000 });
+  // Davriy so'rov yo'q: ochiq qolgan tab Neon'ni uyg'oq ushlab, oylik compute kvotasini sarflamasin
+  const unread = useQuery({ queryKey: ['messages', 'unread-count'], queryFn: messagesService.unreadCount });
 
   const refresh = () => qc.invalidateQueries({ queryKey: ['messages'] });
   const toggle = useMutation({
